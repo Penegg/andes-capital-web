@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /united-capitals-fund-v2
+Disallow: /logos_test.html
 
 Sitemap: https://andescapital.lat/sitemap.xml
