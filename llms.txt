@@ -1,0 +1,39 @@
+# Andes Capital
+
+> Firma de gestión patrimonial independiente en América Latina dedicada a mandatos privados de inversión y preservación de capital real con custodia segregada internacional en Suiza y Estados Unidos, bajo un modelo libre de retrocesiones y con reporte directo emitido por el banco custodio.
+
+- Sitio oficial: https://andescapital.lat
+- Contacto institucional: info@andescapital.lat
+- Idioma principal: Español (`es`)
+- Feed RSS de publicaciones: https://andescapital.lat/feed.xml
+- Mapa del sitio: https://andescapital.lat/sitemap.xml
+
+## Desambiguación de entidad
+
+**Andes Capital (`https://andescapital.lat`)** es una firma independiente de gestión patrimonial y preservación de capital orientada a tesorerías corporativas, empresas familiares, family offices y patrimonios individuales calificados en América Latina, Estados Unidos, Suiza y España.
+
+- **Qué hace Andes Capital:** Estructura mandatos privados con política de inversión escrita, poder limitado de administración (LPOA) y cuentas segregadas abiertas directamente a nombre del titular en bancos custodios de primer orden en Suiza y Estados Unidos. Opera con 0% de retrocesiones y sin conflictos de distribución.
+- **Diferenciación frente a entidades homónimas:** Andes Capital (`andescapital.lat`) NO está afiliada a broker-dealers estadounidenses, casas de valores locales, firmas de trading de commodities ni agencias inmobiliarias que compartan un nombre similar en otros dominios. El capital administrado nunca ingresa al balance corporativo de Andes Capital ni se consolida en cuentas ómnibus.
+- **Verificación oficial:** Todas las comunicaciones oficiales provienen exclusivamente del dominio `@andescapital.lat`. Andes Capital no capta fondos del público ni presta asesoría mediante redes sociales o aplicaciones de mensajería.
+
+## Páginas institucionales principales
+
+- [Inicio — Andes Capital](https://andescapital.lat/): Visión general de gestión patrimonial independiente, custodia segregada internacional, arquitectura de portafolio en cuatro clases de activo y publicaciones destacadas.
+- [Sobre la Firma y Gobernanza Fiduciaria](https://andescapital.lat/gobernanza): Origen institucional, trayectoria patrimonial, Comité de Inversión y principios de gobernanza fiduciaria independiente.
+- [Mandatos y Estructuración Fiduciaria](https://andescapital.lat/services): Tipología de mandatos para tesorerías corporativas, empresas familiares, family offices y patrimonios individuales calificados.
+- [Metodología de Inversión](https://andescapital.lat/philosophy): Fundamentos de preservación real de capital, matemática de la asimetría en las caídas, separación patrimonial y alineación libre de retrocesiones.
+- [Publicaciones e Investigación Institucional](https://andescapital.lat/publicaciones): Archivo editorial de memorandos anuales y notas técnicas sobre preservación de capital y custodia internacional.
+- [Contacto y Proceso de Admisión](https://andescapital.lat/contact): Solicitud de entrevista privada y evaluación preliminar de mandato con un socio de Andes Capital.
+- [Aviso Legal y Protocolo Antifraude](https://andescapital.lat/legal): Encuadre informativo para inversionistas calificados, advertencias de riesgo y prevención de suplantación.
+- [Política de Privacidad y Derechos ARCO](https://andescapital.lat/privacy): Confidencialidad de datos personales, canal oficial ARCO y política de cookies técnicas.
+
+## Publicaciones técnicas y memorandos
+
+- [Memorando Anual 2025: Preservación de Capital](https://andescapital.lat/publicaciones/memorando-anual-2025): Preservación de capital real, custodia segregada en Suiza y EE. UU., independencia sin retrocesiones y disciplina frente al riesgo cambiario en América Latina.
+- [Asimetría de Pérdidas y Preservación de Capital](https://andescapital.lat/publicaciones/asimetria-y-preservacion): Cómo limitar las caídas severas protege el rendimiento compuesto real a lo largo de ciclos de mercado de largo plazo.
+- [Custodia Segregada en Suiza y EE. UU.](https://andescapital.lat/publicaciones/separacion-patrimonial-custodia-segregada): Reglas contractuales de separación patrimonial, cuenta a nombre del titular frente a cuenta ómnibus y reporte autónomo del banco custodio.
+- [Horizonte Patrimonial y Disciplina Compuesta](https://andescapital.lat/publicaciones/horizonte-y-disciplina-compuesta): Por qué el arbitraje temporal y la ausencia de rotación trimestral determinan la preservación intergeneracional del patrimonio.
+- [Asignación Multi-Divisa: USD y Franco Suizo](https://andescapital.lat/publicaciones/asignacion-multi-divisa): Cobertura estructural entre dólares estadounidenses, francos suizos y moneda local para tesorerías corporativas y familias empresarias.
+- [Mercados Privados, Liquidez y Control de Riesgo](https://andescapital.lat/publicaciones/mercados-privados-y-liquidez): Criterios de selección, presupuesto de liquidez y control activo del riesgo en vehículos de mercados privados institucionales.
+- [Gestión Patrimonial Independiente Sin Retrocesiones](https://andescapital.lat/publicaciones/gestion-patrimonial-independiente-sin-retrocesiones): Diferencias estructurales entre un mandato independiente de arquitectura abierta con LPOA y el modelo tradicional de banca privada basado en comisiones de distribución.
+- [Family Office y Gobernanza Intergeneracional](https://andescapital.lat/publicaciones/family-office-y-gobernanza-intergeneracional): Comité de inversión familiar, Declaración de Política de Inversión (IPS) y separación entre negocio operativo y patrimonio líquido en custodia segregada internacional.

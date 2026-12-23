@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Andes Capital — Publicaciones y Memorandos</title>
+    <link>https://andescapital.lat/publicaciones</link>
+    <description>Memorandos anuales, notas técnicas de preservación patrimonial, custodia segregada internacional en Suiza y Estados Unidos y gobernanza de family office por Andes Capital.</description>
+    <language>es</language>
+    <managingEditor>info@andescapital.lat (Andes Capital)</managingEditor>
+    <webMaster>info@andescapital.lat (Andes Capital)</webMaster>
+    <lastBuildDate>Thu, 07 Aug 2025 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://andescapital.lat/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://andescapital.lat/icon-512.png</url>
+      <title>Andes Capital</title>
+      <link>https://andescapital.lat/</link>
+    </image>
+    <item>
+      <title>Family Office y Gobernanza Intergeneracional | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/family-office-y-gobernanza-intergeneracional</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/family-office-y-gobernanza-intergeneracional</guid>
+      <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
+      <category>Family Office</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Guía de Andes Capital sobre family office y gobernanza intergeneracional: Comité de Inversión, política escrita (IPS) y custodia segregada en Suiza y EE. UU.</description>
+    </item>
+    <item>
+      <title>Gestión Patrimonial Sin Retrocesiones | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/gestion-patrimonial-independiente-sin-retrocesiones</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/gestion-patrimonial-independiente-sin-retrocesiones</guid>
+      <pubDate>Thu, 03 Jul 2025 00:00:00 GMT</pubDate>
+      <category>Modelo Fiduciario</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Comparativa técnica de Andes Capital entre gestión patrimonial independiente sin retrocesiones y banca privada tradicional: incentivos, arquitectura abierta y custodia segregada.</description>
+    </item>
+    <item>
+      <title>Mercados Privados, Liquidez y Control de Riesgo | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/mercados-privados-y-liquidez</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/mercados-privados-y-liquidez</guid>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Mercados Privados</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Criterios de Andes Capital para evaluar mercados privados: presupuesto de liquidez, dispersión de gestores, debida diligencia y selección libre de conflictos.</description>
+    </item>
+    <item>
+      <title>Asignación Multi-Divisa: USD y Franco Suizo | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/asignacion-multi-divisa</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/asignacion-multi-divisa</guid>
+      <pubDate>Thu, 08 May 2025 00:00:00 GMT</pubDate>
+      <category>Arquitectura Cambiaria</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Guía institucional de Andes Capital sobre asignación multi-divisa: equilibrio entre dólares, francos suizos y moneda local para patrimonios y tesorerías.</description>
+    </item>
+    <item>
+      <title>Horizonte Patrimonial y Disciplina Compuesta | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/horizonte-y-disciplina-compuesta</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/horizonte-y-disciplina-compuesta</guid>
+      <pubDate>Thu, 10 Apr 2025 00:00:00 GMT</pubDate>
+      <category>Filosofía de Inversión</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Ensayo de Andes Capital sobre arbitraje temporal, control de la rotación trimestral y gobernanza escrita para sostener el interés compuesto intergeneracional.</description>
+    </item>
+    <item>
+      <title>Custodia Segregada en Suiza y EE. UU. | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/separacion-patrimonial-custodia-segregada</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/separacion-patrimonial-custodia-segregada</guid>
+      <pubDate>Fri, 14 Mar 2025 00:00:00 GMT</pubDate>
+      <category>Gobernanza y Custodia</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Conozca las cuatro reglas contractuales de separación patrimonial y custodia segregada en Suiza y EE. UU. aplicadas en los mandatos de Andes Capital.</description>
+    </item>
+    <item>
+      <title>Asimetría de Pérdidas y Preservación de Capital | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/asimetria-y-preservacion</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/asimetria-y-preservacion</guid>
+      <pubDate>Tue, 18 Feb 2025 00:00:00 GMT</pubDate>
+      <category>Gestión de Riesgo</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Análisis técnico de Andes Capital sobre la matemática de la asimetría en las caídas, distribuciones de colas gruesas y protección del interés compuesto real.</description>
+    </item>
+    <item>
+      <title>Memorando Anual 2025: Preservación de Capital | Andes Capital</title>
+      <link>https://andescapital.lat/publicaciones/memorando-anual-2025</link>
+      <guid isPermaLink="true">https://andescapital.lat/publicaciones/memorando-anual-2025</guid>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 GMT</pubDate>
+      <category>Memorando Anual</category>
+      <author>info@andescapital.lat (Andes Capital)</author>
+      <description>Memorando Anual 2025 de Andes Capital: preservación de capital real, custodia segregada en Suiza y EE. UU., independencia sin retrocesiones y disciplina cambiaria.</description>
+    </item>
+  </channel>
+</rss>
