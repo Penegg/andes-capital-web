@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <path d="M 14 14 L 32 14 L 40 30 L 22 46 L 14 46 Z" fill="#FF5E00"/>
+  <path d="M 28 14 L 46 14 L 54 30 L 36 46 L 28 46 Z" fill="#FF8A00" opacity="0.9"/>
+  <text x="62" y="38" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="2" fill="#002366">PRIMAX</text>
+</svg>
